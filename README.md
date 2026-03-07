@@ -42,8 +42,6 @@ Gjurmimi i studentëve që hyjnë në universitet si ekselentë (Viti 1 me mesat
 
 ##  Struktura e Skedarëve
 * `analiza.ipynb`: Notebook-u me kodin e plotë dhe grafikët.
-* `C:\Users\USER\Downloads\excelat\Studentet_Full_Cleaned_Final2.xlsx`: Folderi që përmban datasetin e pastruar (për arsye privatësie, të dhënat sensitive janë anonimizuara).
-*
 
 ---
-**Punoi: Adisa** *Master në Inxhinieri Matematike dhe Informatike, FSHN.*
+**Punoi: Adisa Hoxhaj** *Master në Inxhinieri Matematike dhe Informatike, FSHN.*
