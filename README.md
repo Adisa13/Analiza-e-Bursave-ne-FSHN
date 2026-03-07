@@ -42,5 +42,6 @@ Gjurmimi i studentëve që hyjnë në universitet si ekselentë (Viti 1 me mesat
 
 ##  Struktura e Skedarëve
 *`analiza.ipynb`: Notebook-u me kodin e plotë dhe grafikët.
+
 ---
 **Punoi: Adisa Hoxhaj** *Master në Inxhinieri Matematike dhe Informatike, FSHN.*
