@@ -41,7 +41,7 @@ Gjurmimi i studentëve që hyjnë në universitet si ekselentë (Viti 1 me mesat
 * Ky rezultat evidenton hendekun e vështirësisë akademike dhe nevojën për mbështetje të shtuar për studentët e vitit të parë.
 
 ##  Struktura e Skedarëve
-*`analiza.ipynb`: Notebook-u me kodin e plotë dhe grafikët.
+* `analiza.ipynb`: Notebook-u me kodin e plotë dhe grafikët.
 ##  Aksesi në të Dhëna
 * **[Raw Data (PDF)](./Raw_Data):** Përmban 17 listat origjinale të shkarkuara nga faqja zyrtare e FSHN.
 * **[Cleaned Dataset (Excel)](./Processed_Data/dataset_final.xlsx):** Baza e të dhënave e unifikuar dhe e pastruar, gati për analizë.
